@@ -9,28 +9,99 @@
 	<style type="text/css">
 		#header-title {
 			font-size: 24px;
+			margin-bottom: 12px;
 		}
 
 		#visualization-activity {
-			width: 600px;
-			height: 500px;
+			width: 592px;
+			height: 340px;
 		}
 
 		/* YOUR CSS CODE WILL GO HERE */
+		.axis-line {
+			stroke: #8f8f8f;
+			stroke-width: 1;
+		}
 
+		.tick-line {
+			stroke: #a8a8a8;
+			stroke-width: 1;
+		}
 
+		.tick-label,
+		.station-label {
+			fill: #333333;
+			font-size: 12px;
+		}
+
+		.axis-label {
+			fill: #111111;
+			font-size: 17px;
+		}
+
+		.bar-line-1 {
+			fill: blue;
+		}
+
+		.bar-line-2 {
+			fill: green;
+		}
+
+		.bar-line-3 {
+			fill: orange;
+		}
 	</style>
 </head>
 
 <body>
 	<h1 id="header-title">
-		In-Class Acitivity by REPLACE_WITH_YOUR_NAME
+		In-Class Acitivity by Kyeongwoo Lee
 	</h1>
 
 	<svg id="visualization-activity">
 		<!-- YOUR SVG CODE WILL GO HERE -->
+		<line class="axis-line" x1="100" y1="20" x2="100" y2="280"></line>
+		<line class="axis-line" x1="100" y1="280" x2="520" y2="280"></line>
 
+		<g class="ticks">
+			<line class="tick-line" x1="94" y1="280" x2="100" y2="280"></line>
+			<text class="tick-label" x="90" y="284" text-anchor="end">0</text>
 
+			<line class="tick-line" x1="94" y1="221" x2="100" y2="221"></line>
+			<text class="tick-label" x="90" y="225" text-anchor="end">20,000</text>
+
+			<line class="tick-line" x1="94" y1="154" x2="100" y2="154"></line>
+			<text class="tick-label" x="90" y="158" text-anchor="end">40,000</text>
+
+			<line class="tick-line" x1="94" y1="87" x2="100" y2="87"></line>
+			<text class="tick-label" x="90" y="91" text-anchor="end">60,000</text>
+
+			<line class="tick-line" x1="94" y1="20" x2="100" y2="20"></line>
+			<text class="tick-label" x="90" y="24" text-anchor="end">80,000</text>
+		</g>
+
+		<g class="bars">
+			<rect class="bar-line-2" x="110" y="38" width="40" height="242"></rect>
+			<text class="station-label" x="130" y="301" text-anchor="middle">홍대입구</text>
+
+			<rect class="bar-line-2" x="185" y="70" width="40" height="210"></rect>
+			<text class="station-label" x="205" y="301" text-anchor="middle">잠실(송파구청)</text>
+
+			<rect class="bar-line-3" x="260" y="102" width="40" height="178"></rect>
+			<text class="station-label" x="280" y="301" text-anchor="middle">고속터미널</text>
+
+			<rect class="bar-line-1" x="335" y="145" width="40" height="135"></rect>
+			<text class="station-label" x="355" y="301" text-anchor="middle">서울역</text>
+
+			<rect class="bar-line-2" x="400" y="153" width="40" height="127"></rect>
+			<text class="station-label" x="420" y="301" text-anchor="middle">신림</text>
+
+			<rect class="bar-line-2" x="475" y="155" width="40" height="125"></rect>
+			<text class="station-label" x="495" y="301" text-anchor="middle">신도림</text>
+		</g>
+
+		<text class="axis-label" x="30" y="170" text-anchor="middle" transform="rotate(-90 30 160)">Entry Count</text>
+		<text class="axis-label" x="295" y="323" text-anchor="middle">Station Name</text>
 	</svg>
 
 </body>
